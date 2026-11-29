@@ -157,3 +157,7 @@ To clear the device's Zigbee pairing data (this keeps the saved light state; `Er
 1.  Press and hold the physical **BOOT button** (GPIO 9) on the XIAO ESP32-C6.
 2.  Keep it pressed for at least **3 seconds**.
 3.  The board serial console will print a reset message, clear the pairing data, and reboot the device in pairing mode.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 only (GPL-3.0-only). See [`COPYING`](COPYING) for the full text. Parts of `simple-zigbee-ring-led.ino` are adapted from Espressif's Arduino Zigbee examples, which are licensed under the Apache License 2.0. The license notice remains in that file, and the full text is in [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
