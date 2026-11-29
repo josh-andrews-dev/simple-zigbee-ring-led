@@ -16,7 +16,9 @@ standards. What this repo is missing today:
 - A GitHub-hosted workflow (C3) that compiles the sketch on every PR.
 - A `vX.Y.Z` tag with release notes for each build flashed to a device (none exist; two
   devices in the house run an unknown build).
-- This is a public repo with no LICENSE; Josh chose to leave it that way (2026-10-09).
+
+License: GPL-3.0-only (`COPYING`, decided 2026-11-29; see `docs/decisions.md`). New source files
+get a `SPDX-License-Identifier: GPL-3.0-only` header; files copied unchanged from repo-standard do not.
 
 Outside contributors: changes reach `main` only by a squash-merged pull request; the repo's
 ruleset requires the pull request and its merge settings allow only squash.
